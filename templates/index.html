@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purchase Prediction Upload</title>
+</head>
+
+<body>
+    <h1>Predict Next Purchase</h1>
+    <p>Upload your Transaction History and Current Cart to see purchase probabilities.</p>
+    <form method="POST" action="/predict" enctype="multipart/form-data">
+        <label for="history">History CSV:</label>
+        <input type="file" name="history_file" id="history" accept=".csv" required><br><br>
+
+        <label for="cart">Cart CSV:</label>
+        <input type="file" name="cart_file" id="cart" accept=".csv" required><br><br>
+
+        <input type="submit" value="Analyze Probability">
+    </form>
+</body>
+
+</html>

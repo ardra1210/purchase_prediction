@@ -1,0 +1,10 @@
+CustomerID,TransactionID,Product
+1,101,Biscut
+1,101,Soap
+1,102,Shampoo
+1,102,Tissues
+1,103,Shampoo
+1,103,Biscut
+2,104,Soap
+2,105,Soap
+2,106,Tissues

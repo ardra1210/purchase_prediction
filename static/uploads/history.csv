@@ -1,0 +1,10 @@
+CustomerID,TransactionID,Product
+1,101,Milk
+1,101,Bread
+1,102,Milk
+1,102,Eggs
+1,103,Milk
+1,103,Butter
+2,104,Bread
+2,105,Bread
+2,106,Eggs

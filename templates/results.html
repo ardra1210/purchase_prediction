@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Results</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Purchase Probability Results</h1>
+    <p>Based on your history, here are the probabilities of buying the items currently in your cart:</p>
+
+    {% for table in tables %}
+    {{ table|safe }}
+    {% endfor %}
+
+    <br>
+    <a href="/">Go Back</a>
+</body>
+
+</html>
